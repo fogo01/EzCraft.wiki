@@ -7,8 +7,10 @@ Diamond Hammer
 Chunk Hammer
 
 Aluminum Ingot
-
+![](https://github.com/fogo01/EzCraft/blob/master/src/main/resources/assets/ezcraft/textures/items/AlIngot.png)
 
 Railgun
+![](https://github.com/fogo01/EzCraft/blob/master/src/main/resources/assets/ezcraft/textures/items/RailGun.png)
 
 Redstone Bolt
+![](https://github.com/fogo01/EzCraft/blob/master/src/main/resources/assets/ezcraft/textures/items/RedstoneBolt.png)
