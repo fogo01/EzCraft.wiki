@@ -1,4 +1,4 @@
-Iron Hammer
+[Iron Hammer](https://github.com/fogo01/EzCraft/wiki/Iron-Hammer)
 ![](https://github.com/fogo01/EzCraft/blob/master/src/main/resources/assets/ezcraft/textures/items/IronHammer.png)
 
 Diamond Hammer
