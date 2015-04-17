@@ -1,7 +1,7 @@
 [Iron Hammer](https://github.com/fogo01/EzCraft/wiki/Iron-Hammer)
 ![](https://github.com/fogo01/EzCraft/blob/master/src/main/resources/assets/ezcraft/textures/items/IronHammer.png)
 
-Diamond Hammer
+[Diamond Hammer]((https://github.com/fogo01/EzCraft/wiki/Diamond-Hammer))
 ![](https://github.com/fogo01/EzCraft/blob/master/src/main/resources/assets/ezcraft/textures/items/DiamondHammer.png)
 
 Chunk Hammer
