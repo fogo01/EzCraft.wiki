@@ -15,4 +15,8 @@ Railgun
 Redstone Bolt
 ![](https://github.com/fogo01/EzCraft/blob/master/src/main/resources/assets/ezcraft/textures/items/RedstoneBolt.png)
 
+[Godly Ingot](https://github.com/fogo01/EzCraft/wiki/GodlyIngot)
+![](https://github.com/fogo01/EzCraft/blob/master/src/main/resources/assets/ezcraft/textures/items/GodlyIngot.png)
+
+
 [Godly Tools](https://github.com/fogo01/EzCraft/wiki/Godly-Tools)
