@@ -1,2 +1,2 @@
-## Diamond Hammer ![](github.com/gogo01/EzCraft/src/main/resources/assets/ezcraft/textures/items/DiamondHammer.png)#
+## Diamond Hammer ![](https://raw.githubusercontent.com/fogo01/EzCraft/master/src/main/resources/assets/ezcraft/textures/items/DiamondHammer.png)#
 ![](https://dl.dropboxusercontent.com/u/54549584/minecraft/mods/1.7/ezcraft/wiki/DiamondHammer.png)
